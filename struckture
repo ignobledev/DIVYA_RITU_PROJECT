@@ -1,0 +1,47 @@
+saree-and-suit/
+│
+├── backend/
+│   ├── config/
+│   │   └── db.js
+│   ├── controllers/
+│   │   ├── authController.js
+│   │   ├── productController.js
+│   │   ├── orderController.js
+│   │   └── paymentController.js
+│   ├── middleware/
+│   │   └── auth.js
+│   ├── models/
+│   │   ├── User.js
+│   │   ├── Product.js
+│   │   └── Order.js
+│   ├── routes/
+│   │   ├── authRoutes.js
+│   │   ├── productRoutes.js
+│   │   ├── orderRoutes.js
+│   │   └── paymentRoutes.js
+│   ├── .env
+│   ├── server.js
+│   └── package.json
+│
+└── frontend/
+    ├── public/
+    ├── src/
+    │   ├── components/
+    │   │   ├── Navbar.jsx
+    │   │   ├── Footer.jsx
+    │   │   └── ProductCard.jsx
+    │   ├── context/
+    │   │   └── CartContext.jsx
+    │   ├── pages/
+    │   │   ├── Home.jsx
+    │   │   ├── Products.jsx
+    │   │   ├── ProductDetails.jsx
+    │   │   ├── Login.jsx
+    │   │   ├── Register.jsx
+    │   │   ├── Cart.jsx
+    │   │   ├── Checkout.jsx
+    │   │   └── Admin.jsx
+    │   ├── App.jsx
+    │   ├── main.jsx
+    │   └── style.css
+    └── package.json
