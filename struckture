@@ -45,3 +45,13 @@ saree-and-suit/
     │   ├── main.jsx
     │   └── style.css
     └── package.json
+
+
+   mkdir frontend
+cd frontend
+
+npm create vite@latest . -- --template react
+npm install
+
+npm install react-router-dom lucide-react
+npm install tailwindcss @tailwindcss/vite 
